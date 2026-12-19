@@ -2,21 +2,26 @@
 
 Course: [Full Stack Open Part 1](https://fullstackopen.com/en/part1)
 
-Use this folder for notes, scratch implementations, and exercises you want to redo. Keep a short record of what felt familiar, what was rusty, and what you want to be quizzed on.
+## People Manager
 
-## React playground
+From the repository root, run the following commands. Install dependencies on the first run after cloning.
 
-[`app/`](app/) is a Vite + React starter project. Its dependencies are installed, but the learner has not yet confirmed running it. From this folder, start it with:
-
-```bash
-cd app
+```powershell
+cd part1/bareTest
+npm ci
 npm run dev
 ```
 
-The separate `components.jsx` file holds scratch component attempts. The guided setup lesson is tracked as this repo's Part 0; see [Part 0 setup](../part0/README.md).
+Open the local URL printed by Vite. [App.jsx](bareTest/src/App.jsx) contains the Manager component. It adds and removes people, changes ages, reports invalid fields, and shows a message when the list is empty.
 
-## Notes
+## Next exercise
 
-## Questions to revisit
+Extract a Person component for one row. First decide which props it needs. Keep the people array in Manager.
 
-## Exercise work
+After the refactor, test adding a person, changing one age, deleting everyone, and adding again. Check what happens when the age field is cleared or the decrement button is clicked at zero.
+
+## Other practice files
+
+- [bare-react](bare-react/src/App.jsx) contains the first manual setup with Counter, FruitList, and NameInput.
+- [components.jsx](components.jsx) contains earlier practice attempts.
+- [app](app/) is the original Vite starter.

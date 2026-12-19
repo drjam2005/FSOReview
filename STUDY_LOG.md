@@ -62,3 +62,25 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Updated the Part 0 setup guide with the correct command for running from inside `part0/`, documented the distinction between the Part 0 setup project and Part 1 playground, and replaced the generated Vite README with study-focused guidance.
 - Updated root, per-part, notes, Codex, progress, and repository instruction Markdown files to reflect the same current state.
 - Paused before creating the Part 0 app so the learner can push. Resume with `npm create vite@latest react-starter -- --template react` from `part0/`, waiting for output.
+
+## 2026-12-20 — Part 0 setup resumed
+
+- Learner asked to continue. Confirmed the starter folder was absent and explained that Vite generates the initial React files. Awaiting the first prompt or output before proceeding.
+- Learner asked about omitting the template flag. Explained interactive framework and variant selection versus preselecting React with JavaScript. Awaiting terminal output.
+- Learner understood template selection and requested Part 1. Found the Part 0 TypeScript starter and corrected counter JSX. Asked about independent state in two counters. Awaiting prediction.
+- Learner correctly explained that each Counter has its own state. Confirmed the resulting counts of 2 and 0. Next, conditionally display "Goal reached!" at 5 or above.
+- Learner used && correctly but tried to reassign a constant after calling setCount and returned adjacent JSX. Explained deriving the condition during render. Await that edit before practicing fragments.
+- Completed conditional rendering. The learner moved isReached into component scope, grouped siblings with a fragment, and correctly selected messages with a ternary. Next up is map() for lists.
+- Completed list rendering. The learner corrected a quoted key to use each fruit's ID, so the two Apples have distinct keys. Next, include FruitList in App.
+- Added FruitList to App and wrote a controlled NameInput with separate draft and submitted values. Paused before preventDefault to learn a minimal manual React setup in part1/bare-react.
+- Manually set up part1/bare-react and started Vite on port 5173. Learner explained dependency types and the root container. Reviewed named and default imports. Learner confirmed the heading rendered in the browser. Next, build a controlled input directly in App.
+- Learner confirmed the form works after adding preventDefault, updating the greeting on submit and making Reset a non-submit button. Asked how to reuse the minimal setup.
+- Learner independently recreated the React setup in part1/bareTest and confirmed the heading rendered. Next up is debugging state updates.
+- Traced mixed state updates and identified which references change after an immutable update. Started People Manager with correct age updates. Next, group each person's controls inside the keyed list item.
+
+## 2026-12-20 — People Manager checkpoint
+
+- The learner requested milestone-based logging. Skip routine exchanges.
+- In `part1/bareTest/src/App.jsx`, the learner grouped each row under a keyed list item, fixed ID passing for deletion, and derived the next ID from the pending array. The form resets after submission and reports blank names and negative ages.
+- Reviewed why a numeric zero can appear with logical AND. The learner now renders either a complete list or a standalone empty-state paragraph.
+- Paused before extracting Person. Resume by asking which props it needs from Manager. Later test empty age input and decrementing at zero.

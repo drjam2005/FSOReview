@@ -36,7 +36,7 @@ If your terminal is already inside `FSOReview/part0`, use `react-starter` as the
 npm create vite@latest react-starter -- --template react
 ```
 
-The interactive walkthrough is currently paused before this scaffold command. Node and npm versions have been checked; the Vite app for this Part 0 has not been created yet. There is a separate starter app under `part1/app`.
+The commands above create a fresh JavaScript starter. The learner tried the TypeScript scaffold and later set up React manually in [Part 1](../part1/README.md). This folder currently contains only the setup guide.
 
 What each command does:
 
