@@ -2,12 +2,10 @@
 
 Course: [Full Stack Open Part 2](https://fullstackopen.com/en/part2)
 
-Use this folder for notes, scratch implementations, and exercises you want to redo. Keep a short record of what felt familiar, what was rusty, and what you want to be quizzed on.
+## Resume here
 
-Progress across all parts is tracked in [`../PROGRESS.md`](../PROGRESS.md), with session notes in [`../STUDY_LOG.md`](../STUDY_LOG.md). This part has not been started yet.
+Why does React need a stable `key` when rendering a list?
 
-## Notes
+This recall question is still open. No Part 2 exercises have started. Next, revisit rendering collections and modules using [Course Information](../part1/app/src/App.jsx).
 
-## Questions to revisit
-
-## Exercise work
+Track exercises in [PROGRESS.md](../PROGRESS.md) and milestones in [STUDY_LOG.md](../STUDY_LOG.md).

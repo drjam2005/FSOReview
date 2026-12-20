@@ -32,7 +32,7 @@ Update this page as you review. Mark a topic complete when you can explain it an
 - [x] Clamp decrement updates to a minimum age of zero with a conditional expression
 - [x] Verify the decrement clamp at zero in the browser — added a person at age zero and confirmed decrement leaves it at zero
 - [ ] Practice debugging React applications in browser developer tools
-- [ ] Review the Part 1 exercises
+- [x] Review the Part 1 exercises (1.1–1.14)
 - [x] Exercise 1.1 Course Information — rendered three parts and verified the total in the browser
 - [x] Exercise 1.1 — Header receives the course value from App through props
 - [x] Exercise 1.1 — Content receives three `{ name, count }` objects from App and renders them
@@ -41,13 +41,23 @@ Update this page as you review. Mark a topic complete when you can explain it an
 - [x] Exercise 1.2 — Define a reusable `Part` component with `name` and `count` props
 - [x] Exercise 1.2 — Have Content render three Part components with matching name/count props
 - [x] Exercise 1.2 — Verify the refactored Content in the browser — all three parts and total 6 still render
-- [ ] Exercise 1.3 — Represent each part as its own object
-- [ ] Exercise 1.3 — Pass the separate objects through Content and Total
-- [ ] Exercise 1.4 — Combine the part objects into an array and update components
+- [x] Exercise 1.3 — Represent each part as its own object
+- [x] Exercise 1.3 — Pass the separate objects through Content and Total
+- [x] Exercise 1.4 — Combine the part objects into an array and update components
+- [x] Exercise 1.5 — Group the course name and parts in one object
+- [x] Exercise 1.6 — Unicafe feedback buttons and counts
+- [x] Exercise 1.7 — Show total feedback, average score and positive percentage
+- [x] Exercise 1.8 — Extract a Statistics component
+- [x] Exercise 1.9 — Show “No feedback given” until the first vote
+- [x] Exercise 1.10 — Extract reusable Button and StatisticLine components
+- [x] Exercise 1.11 — Display statistics in an HTML table
+- [x] Exercise 1.12 — Display a random anecdote on button click
+- [x] Exercise 1.13 — Track votes for each anecdote
+- [x] Exercise 1.14 — Display the anecdote with the most votes
 
 ## Part 2 — Communicating with server
 
-- [ ] Rendering collections and modules
+- [ ] Rendering collections and modules — resume with the React list key recall question
 - [ ] Working with forms
 - [ ] Getting data from a server
 - [ ] Altering data on the server
@@ -77,6 +87,18 @@ Update this page as you review. Mark a topic complete when you can explain it an
 | 2026-12-20 | Part component defined | Wrote `Part({ name, count })` and kept the course Header separate | Replace Content's repeated headings with three Part instances |
 | 2026-12-20 | Content uses Part components | Replaced repeated headings with three Part instances and passed each part's name/count | Verify the refactored page in the browser |
 | 2026-12-20 | Course Information 1.2 verified | Browser still shows all three parts and total 6 after Content was refactored to Part components | Continue with exercise 1.3 |
+| 2026-12-21 | Course Information 1.3 verified | Passed separate objects to Content and Total and confirmed all three parts and total 6 in the browser | Combine the objects into an array for 1.4 |
+| 2026-12-21 | Course Information 1.4 verified | Rendered parts with map and summed counts with reduce. Browser showed three parts and total 6. | Build a course object for 1.5 |
+| 2026-12-21 | Course Information 1.5 verified | Passed only the name or parts to each component. Browser showed the course name, three parts and total 6. | Start Unicafe 1.6 |
+| 2026-12-21 | Unicafe 1.6 verified | Three buttons display independent counts using a shared increment function. | Derive statistics for 1.7 |
+| 2026-12-21 | Unicafe 1.7 verified | Two good, one neutral and one bad gave 4 total, 0.25 average and 50% positive. | Extract Statistics for 1.8 |
+| 2026-12-21 | Unicafe 1.8 verified | Statistics derives values from three props. Browser check passed. | Add conditional rendering for 1.9 |
+| 2026-12-21 | Unicafe 1.9 verified | Guard clause handles zero votes before division. Browser check passed. | Extract Button and StatisticLine for 1.10 |
+| 2026-12-21 | Unicafe 1.10 verified | Reusable buttons and statistic lines passed browser checks. | Render statistics in a table for 1.11 |
+| 2026-12-21 | Unicafe 1.11 verified | All six table rows update with no console warnings. | Start Anecdotes 1.12 |
+| 2026-12-21 | Anecdotes 1.12 verified | Random selection works in the browser. | Track votes per anecdote for 1.13 |
+| 2026-12-21 | Anecdotes 1.13 verified | Independent vote counts persist when switching anecdotes. | Find the highest vote count for 1.14 |
+| 2026-12-21 | Anecdotes 1.14 verified | Leader and count remain correct when selection changes. All 14 Part 1 exercises complete. | Part 2 collections and modules |
 | 2026-12-20 | Blank age validation | Added a `Number.isNaN(age)` guard before adding a person and removed draft-age checks from person handlers | Verify the blank-input case in the browser; guard decrement at zero |
 | 2026-12-20 | Blank age validation checked | Confirmed the browser shows the age error and does not append the person when age is blank | Prevent decrementing below zero |
 | 2026-12-20 | Decrement clamp added | Added a conditional update that returns zero instead of a negative age | Verify clicking decrement at zero in the browser |

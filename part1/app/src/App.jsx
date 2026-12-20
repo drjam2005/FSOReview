@@ -1,25 +1,21 @@
-function Header({ course }) {
+function Header({ name }) {
 	return (
-		<h1> {course} </h1>
+		<h1> {name} </h1>
 	)
 }
 
-function Content({ contents }) {
+function Content({ parts }){
 	return (
 		<> 
-			<Part name={contents[0].name} count={contents[0].count} />
-			<Part name={contents[1].name} count={contents[1].count} />
-			<Part name={contents[2].name} count={contents[2].count} />
+			{parts.map(p => 
+				<Part key={p.name} name={p.name} count={p.count} />
+			)}
 		</>
 	)
 }
 
-function Total({ contents }) {
-	let total = 0;
-	total =
-		contents[0].count + 
-		contents[1].count + 
-		contents[2].count;
+function Total({ parts }){
+	const total = parts.reduce((acc, elem) => acc + elem.count, 0);
 	return (
 		<>
 			<h4> Total: {total} </h4>
@@ -34,22 +30,26 @@ function Part({ name, count }) {
 }
 
 function App() {
-	const course1 = "myCourse1";
+	const courseName = "myCourse";
 
-	const contentStuff = [
-		{name: "myCourse1", count: 1},
-		{name: "myCourse2", count: 2},
-		{name: "myCourse3", count: 3},
+	const part1 = {name: "myCourse1", count: 1};
+	const part2 = {name: "myCourse2", count: 2};
+	const part3 = {name: "myCourse3", count: 3};
+
+	const parts = [
+		part1,
+		part2,
+		part3
 	];
 
+	const course = { name: courseName, parts };
+
 	return (
-	<>
-		<Header course={course1} />
-
-		<Content contents={contentStuff} />
-
-		<Total contents={contentStuff} />
-	</>
+		<>
+			<Header name={course.name} />
+			<Content parts={course.parts} />
+			<Total parts={course.parts} />
+		</>
 	)
 }
 

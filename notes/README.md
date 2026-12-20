@@ -3,3 +3,9 @@
 Put cross-part notes, explanations in your own words, and questions here. Prefer concise summaries, examples, and links back to the official course material.
 
 The current learning snapshot is in [`../CODEX_README.md`](../CODEX_README.md); use [`../STUDY_LOG.md`](../STUDY_LOG.md) for the chronological review record.
+
+## Part 1 patterns to reuse
+
+- [Unicafe](../part1/app/src/Unicafe.jsx) stores the three counters and derives the statistics. Returning early when the total is zero avoids dividing by zero.
+- [Anecdotes](../part1/app/src/Anecdotes.jsx) uses `map` to create a new votes array. The selected index and the leading index can differ, so each display reads its own count.
+- [Course Information](../part1/app/src/App.jsx) is the starting example for the Part 2 list review.

@@ -26,7 +26,7 @@ Use the official course pages as the source of truth for instructions. Keep your
 
 Each part folder has a README to record what you reviewed and exercises you want to redo. Add projects or exercises beneath that folder as you go.
 
-The active project is [People Manager](part1/bareTest/src/App.jsx). See [Part 1](part1/README.md) for startup commands and the next exercise.
+All 14 [Part 1 exercises](part1/app/README.md) are complete. Resume with [Part 2](part2/README.md) and the question about React list keys.
 
 ## Review approach
 

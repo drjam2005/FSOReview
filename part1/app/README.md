@@ -1,13 +1,13 @@
 # Part 1 React playground
 
-This is the Vite + React starter app for trying Part 1 components in a browser. It is separate from the Part 0 setup walkthrough in `../../part0/README.md`.
+All three exercise series were checked in the browser.
 
-From this directory, run:
+| Exercises | Component | Practice |
+|---|---|---|
+| 1.1–1.5 | [Course Information](src/App.jsx) | Props, lists and totals |
+| 1.6–1.11 | [Unicafe](src/Unicafe.jsx) | State, callbacks and statistics tables |
+| 1.12–1.14 | [Anecdotes](src/Anecdotes.jsx) | Random selection, immutable votes and the leading anecdote |
 
-```bash
-npm run dev
-```
+From this directory, run `npm ci` after cloning, then `npm run dev`. Open the URL printed by Vite.
 
-Then open the local URL printed by Vite. Edit `src/App.jsx` and save to see the browser update. Keep the project source and lockfile in Git; `node_modules/` is generated locally and ignored by Git.
-
-The starter project and its dependencies are present. Its development server has not yet been confirmed running in the study log.
+[main.jsx](src/main.jsx) currently renders Anecdotes. To revisit another exercise, switch the active `App` import to its file. Keep only one `App` import active.

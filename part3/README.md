@@ -2,9 +2,7 @@
 
 Course: [Full Stack Open Part 3](https://fullstackopen.com/en/part3)
 
-Use this folder for notes, scratch implementations, and exercises you want to redo. Keep a short record of what felt familiar, what was rusty, and what you want to be quizzed on.
-
-Progress across all parts is tracked in [`../PROGRESS.md`](../PROGRESS.md), with session notes in [`../STUDY_LOG.md`](../STUDY_LOG.md). This part has not been started yet.
+Part 3 has not started. Continue with [Part 2](../part2/README.md) first. See [the progress tracker](../PROGRESS.md) for the remaining topics.
 
 ## Notes
 

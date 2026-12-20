@@ -9,19 +9,15 @@ Read this file at the start of a study session, then check `PROGRESS.md`, `STUDY
 - Teach interactively: ask one manageable recall or coding question at a time, respond to the learner's attempt, give targeted hints/explanations, then choose the next step based on what they demonstrate.
 - Be encouraging and matter-of-fact about forgotten material. Rebuild from fundamentals without implying they should already remember it.
 
-## Progress snapshot — 2026-12-20
+## Progress snapshot — 2026-12-21
 
-## Current work
+## Paused after Part 1
 
-People Manager remains in `part1/bareTest/src/App.jsx`. The learner confirmed the manual React setup in the browser and built a controlled form, add/delete handlers, immutable age updates, field-specific errors, an empty-list message, and a `Person` row component. Blank-age validation and the zero-age decrement clamp were verified in the browser.
-
-The learner traced queued state updates, explained reference equality, and used spread, map, and filter. They also practiced props, keyed lists, conditional rendering, and form submission in `part1/components.jsx` and `part1/bare-react`. The Part 0 scaffold was tried locally. The manual Part 1 projects are the runnable examples to use after cloning.
-
-The learner completed official Part 1 exercise 1.1 in `part1/app/src/App.jsx`: Header receives the course prop, Content renders the three `{ name, count }` objects, and Total adds their counts. The learner confirmed the browser displays the parts and total 6.
+All 14 exercises are complete and browser-checked. In `part1/app/src`, Course Information (`App.jsx`) uses props and array methods, Unicafe uses derived statistics and a guard clause, and Anecdotes uses immutable vote updates and a derived leader. `main.jsx` currently renders Anecdotes. Earlier form and validation practice is in `part1/bareTest/src/App.jsx`.
 
 ## How to continue
 
-Course Information exercise 1.2 is complete: Content renders three Part components with the corresponding name/count props, and the learner confirmed the browser still shows the three parts and total 6. The current `contents` array is already the data shape introduced by exercise 1.4, so now step back to exercise 1.3 and practice separate part objects before rebuilding the array.
+Resume Part 2 with the unanswered recall question “Why does React need a stable `key` when rendering a list?” Wait for the learner’s answer. They have used keys before. Continue with rendering collections and modules using Course Information as the starting example. No Part 2 exercise has started.
 
 ## Recordkeeping
 

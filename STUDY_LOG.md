@@ -105,3 +105,19 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Learner refactored Content to render three Part instances with the corresponding name/count props. Marked the source refactor complete; next verify the page in the browser.
 - Learner confirmed the browser still shows all three parts and total 6 after the refactor. Marked Course Information 1.2 complete; check how the current array-of-objects code relates to the next official exercise before proceeding.
 - Since the current app already uses an array of objects, note that this is ahead of the official sequence. Next practice exercise 1.3's three separate part objects, then rebuild the array in 1.4.
+
+## 2026-12-21
+
+- Completed Course Information 1.3. The learner passed three separate objects to Content and Total, destructured the props, and confirmed all three parts and total 6 in the browser. Next, rebuild the array for 1.4.
+- Completed 1.4 with keyed map and reduce starting at zero. Reviewed empty arrays with and without an initial value. Learner confirmed all three parts and total 6 in the browser. Next is the course object in 1.5.
+- Completed 1.5. Learner explained why passing only the needed props makes components easier to manage, refactored Header, Content and Total, and verified the name, three parts and total 6 in the browser. Next is Unicafe 1.6.
+- Completed Unicafe 1.6 in part1/app/src/Unicafe.jsx. Learner explained passing a setter versus calling it and verified independent counts on all three buttons. Next, derive statistics from state.
+- Completed Unicafe 1.7. Learner derived statistics from the counters, guarded division by zero with ternaries and confirmed 4 total, 0.25 average and 50% positive for 2 good, 1 neutral and 1 bad. Next, extract Statistics.
+- Completed Unicafe 1.8. Learner kept state in Unicafe, moved calculations and output into Statistics, removed duplicate calculations and confirmed the browser still works. Next is conditional rendering for zero feedback.
+- Completed Unicafe 1.9. Learner explained why the early return makes both ternaries unnecessary and verified the empty state and first Good vote in the browser. Next, extract Button and StatisticLine.
+- Completed Unicafe 1.10. Learner passed click callbacks to Button, extracted StatisticLine and confirmed all buttons and statistics work in the browser. Next, render each statistic as a table row.
+- Completed Unicafe 1.11. Learner rendered six StatisticLine rows inside tbody and confirmed all values update without console warnings. Next is random anecdote selection in 1.12.
+- Completed Anecdotes 1.12. Learner stored the selected index in state, used Math.floor with Math.random and the array length, and confirmed random selection in the browser. Next, track votes per anecdote.
+- Completed Anecdotes 1.13. Learner used a functional updater and map to increment only the selected index and verified independent counts after switching anecdotes. Next, derive the most-voted anecdote.
+- Completed Anecdotes 1.14 and all Part 1 exercises. Learner derived the leading index with Math.max and indexOf, corrected the displayed vote count and confirmed the leader stays accurate when switching anecdotes. Next, Part 2 collections and modules.
+- Paused for the night before answering the Part 2 recall question about React list keys. Resume there before starting any Part 2 code.
