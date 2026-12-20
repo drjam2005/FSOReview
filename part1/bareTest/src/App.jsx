@@ -1,5 +1,15 @@
 import { useState } from 'react'
 
+function Person({ id, name, age, incrementAge, decrementAge, handleDelete }) {
+	return (
+		<li> {name} {age}
+			<button onClick={() => incrementAge(id)}> increment </button>
+			<button onClick={() => decrementAge(id)}> decrement </button>
+			<button onClick={() => handleDelete(id)}> delete </button>
+		</li> 
+	)
+}
+
 function Manager() {
 	const [people, setPeople] = useState([
 	    { id: 1, name: 'James', age: 21 },
@@ -26,7 +36,7 @@ function Manager() {
 			setValid('name');
 			return;
 		}
-		if (age < 0) {
+		if (age < 0 || Number.isNaN(age)) {
 			setValid('age');
 			return;
 		}
@@ -51,7 +61,7 @@ function Manager() {
 
 	function decrementAge( personID ) {
 		setPeople(prev => 
-			prev.map(p => p.id === personID ? {...p, age: p.age - 1} : p )
+			prev.map(p => p.id === personID ? {...p, age: p.age - 1 < 0 ? 0 : p.age - 1} : p )
 		);
 	}
 
@@ -59,14 +69,7 @@ function Manager() {
 		<> 
 		{people.length > 0 ?  (
 				<ul>
-					{people.map(p => 
-						 <li key={p.id}> {p.name} {p.age}
-						 <button onClick={() => incrementAge(p.id)}> increment </button>
-						 <button onClick={() => decrementAge(p.id)}> decrement </button>
-						 <button onClick={() => handleDelete(p.id)}> delete </button>
-						 </li> 
-						
-					)}
+					{people.map(p => <Person key={p.id} id={p.id} name={p.name} age={p.age} incrementAge={incrementAge} decrementAge={decrementAge} handleDelete={handleDelete}/>)}
 				</ul>
 			) : (
 				<p> No people found. </p>

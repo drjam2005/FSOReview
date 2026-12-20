@@ -13,17 +13,15 @@ Read this file at the start of a study session, then check `PROGRESS.md`, `STUDY
 
 ## Current work
 
-People Manager lives in `part1/bareTest/src/App.jsx`. The learner confirmed the manual React setup in the browser and built a controlled form, add/delete handlers, immutable age updates, field-specific errors, and an empty-list message. The latest UI changes have been reviewed in source only.
+People Manager remains in `part1/bareTest/src/App.jsx`. The learner confirmed the manual React setup in the browser and built a controlled form, add/delete handlers, immutable age updates, field-specific errors, an empty-list message, and a `Person` row component. Blank-age validation and the zero-age decrement clamp were verified in the browser.
 
 The learner traced queued state updates, explained reference equality, and used spread, map, and filter. They also practiced props, keyed lists, conditional rendering, and form submission in `part1/components.jsx` and `part1/bare-react`. The Part 0 scaffold was tried locally. The manual Part 1 projects are the runnable examples to use after cloning.
 
+The learner completed official Part 1 exercise 1.1 in `part1/app/src/App.jsx`: Header receives the course prop, Content renders the three `{ name, count }` objects, and Total adds their counts. The learner confirmed the browser displays the parts and total 6.
+
 ## How to continue
 
-Start with one question and wait for the learner's answer.
-
-**What props would a Person component need from Manager to display one person's name and age and handle increment, decrement, and delete?**
-
-The extraction has not started. Keep the list state in Manager. Let the learner write the component. Later, revisit an empty age input (`valueAsNumber` can return `NaN`) and decrementing below zero. The course exercises are still pending.
+Course Information exercise 1.2 is complete: Content renders three Part components with the corresponding name/count props, and the learner confirmed the browser still shows the three parts and total 6. The current `contents` array is already the data shape introduced by exercise 1.4, so now step back to exercise 1.3 and practice separate part objects before rebuilding the array.
 
 ## Recordkeeping
 
