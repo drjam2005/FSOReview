@@ -1,5 +1,7 @@
 # Full Stack Open Review: Parts 1–3
 
+ideally, have codex read `CODEX_README.md` first
+
 A personal, portable workspace for reviewing Full Stack Open. The goal is to rebuild understanding by writing code, explaining decisions, and revisiting ideas from memory.
 
 For Codex continuation context, see [CODEX_README.md](CODEX_README.md). The repository guidance in `AGENTS.md` asks Codex to read it and maintain the study journal.
