@@ -1,22 +1,43 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import axios from 'axios'
+import Server from './services/persons.js'
 
-function PrintPersons({ persons }) {
+function Button({ person, setPersons }) {
+	return (
+		<button onClick={
+
+			async () => {
+				if(window.confirm(`Delete ${person.name}?` )) {
+					try {
+						await Server.remove(person.id);
+						setPersons((await Server.getAll()) );
+					} catch (error) {
+						console.error(error);
+					}
+				}
+			}
+		}>
+		DELETE
+		</button>
+	)
+}
+
+
+function PrintPersons({ persons, setPersons}) {
 	return (
 		<ol>
 		{
 			persons.map(p => 
-				<li key={p.id}> name: {p.name}, number: {p.number}</li>
+				<li key={p.id}> 
+					name: {p.name}, number: {p.number}
+					<Button person={p} setPersons={setPersons}/>
+				</li>
 			)
 		}
 		</ol>
 	)
 }
 
-async function getPersons() {
-	const response = await axios.get("http://localhost:3001/persons");
-	console.log(response.data);
-}
 
 function Filter({ search, setSearch }) {
 	return (
@@ -51,43 +72,65 @@ function PersonForm({
 }
 
 function Phonebook() {
-	const [persons, setPersons] = useState([
-		{ name: "Arto Hellas", number: "0123-456-789", id: 1}
-	]);
-
+	const [persons, setPersons] = useState([]);
 	const [newName, setNewName] = useState('');
 	const [newNumber, setNewNumber] = useState('');
 	const [search, setSearch] = useState('');
+	const [notif, setNotif] = useState('');
 
-	function addPerson(event) {
+	useEffect(() => {
+		getPersons(setPersons)
+	}, []);
+
+	async function getPersons(setPersons) {
+		const persons = await Server.getAll();
+		setPersons(persons);
+	}
+
+	async function addPerson(event) {
 		event.preventDefault();
 
 		const name = newName.trim();
 		const number = newNumber.trim();
 
-		if(!name){
-			alert('Name field can\'t be empty!');
+		if(!name) {
+			alert("Name must not be empty!");
 			return;
 		}
+
 		if(!number) {
-			alert('Number field can\'t be empty!');
+			alert("Number must not be empty!");
 			return;
 		}
 
+		const existingPerson = persons.find(p => p.name.toLowerCase() === name.toLowerCase());
+		if (existingPerson) {
+			// find id of person
+			if(window.confirm(`${existingPerson.name} already exists. Replace their number?`)) {
+				try {
+					const updatedPerson = await Server.update(existingPerson.id, {...existingPerson, number });
+					console.log(updatedPerson);
+					setPersons(prev => prev.map(p => p.id !== updatedPerson.id ? p : updatedPerson));
+					setNewName('');
+					setNewNumber('');
+				} catch (error) {
+					console.error(error);
+				}
+			}
+			return;
+		}
 
-		if(persons.some(p => p.name === name)) {
+		try {
+			const person = await Server.create(name, number);
+			setPersons(prev => [...prev, person]);
 			setNewName('');
-			alert(`${name} already exists!`);
-			return;
-		}
+			setNewNumber('');
 
-		const newID = Math.max(0, ...persons.map(p => p.id)) + 1;
-		setPersons(prev => 
-			[...prev, { name, number, id: newID }]
-		);
-		
-		setNewName('');
-		setNewNumber('');
+			setNotif(`Added ${name}!`);
+			setTimeout(() => setNotif(''), 5000);
+		} catch (error) {
+			console.error(error);
+		}
 	}
 
 	const searchPersons = persons.filter(p =>
@@ -98,7 +141,7 @@ function Phonebook() {
 		<>
 			<h2> Phonebook </h2>
 			<Filter search={search} setSearch={setSearch} />
-			<PrintPersons persons={searchPersons} />
+			<PrintPersons persons={searchPersons} setPersons={setPersons}/>
 			<PersonForm 
 				addPerson={addPerson}
 				newName={newName}
@@ -106,6 +149,8 @@ function Phonebook() {
 				newNumber={newNumber}
 				setNewNumber={setNewNumber}
 			/>
+
+			<b> {notif} </b>
 		</>
 	)
 }
