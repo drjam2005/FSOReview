@@ -57,9 +57,24 @@ Update this page as you review. Mark a topic complete when you can explain it an
 
 ## Part 2 — Communicating with server
 
-- [ ] Rendering collections and modules — resume with the React list key recall question
-- [ ] Working with forms
+- [x] Rendering collections and modules
+- [x] Render parts with stable IDs and verify the total of 17
+- [x] Exercise 2.1 — Extract Course and verify total 17
+- [x] Exercise 2.2 — Verified the total changed from 17 to 31
+- [x] Exercise 2.3 — Sum exercise counts with reduce
+- [x] Exercise 2.4 — Render multiple courses
+- [x] Exercise 2.5 — Extract Course into a separate module
+- [x] Working with forms
+- [x] Exercise 2.6 — Add names to the Phonebook with a controlled form
+- [x] Exercise 2.7 — Prevent duplicate names
+- [x] Exercise 2.8 — Add phone numbers to contacts
+- [x] Exercise 2.9 — Filter contacts by name regardless of case
+- [x] Exercise 2.10 — Extract Phonebook components
 - [ ] Getting data from a server
+  - [x] Explain why reloading resets contacts held in React state
+  - [x] Predict the order of synchronous logs, a fulfilled promise callback and a zero-delay timer
+  - [ ] Explain how a pending fetch changes the possible callback order
+  - [ ] Load Phonebook contacts from a server
 - [ ] Altering data on the server
 - [ ] Adding styles to React applications
 - [ ] Review the Part 2 exercises

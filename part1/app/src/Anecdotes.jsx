@@ -6,6 +6,7 @@ function Anecdotes() {
 		"my anecdote 2",
 		"my anecdote 3"
 	];
+
 	const [votes, setVotes] = useState(Array(anecdotes.length).fill(0));
 	const [selected, setSelected] = useState(0);
 

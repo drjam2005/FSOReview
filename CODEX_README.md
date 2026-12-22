@@ -9,15 +9,19 @@ Read this file at the start of a study session, then check `PROGRESS.md`, `STUDY
 - Teach interactively: ask one manageable recall or coding question at a time, respond to the learner's attempt, give targeted hints/explanations, then choose the next step based on what they demonstrate.
 - Be encouraging and matter-of-fact about forgotten material. Rebuild from fundamentals without implying they should already remember it.
 
-## Progress snapshot — 2026-12-21
+## Progress snapshot — 2026-12-22
 
-## Paused after Part 1
+## Part 2 in progress
 
-All 14 exercises are complete and browser-checked. In `part1/app/src`, Course Information (`App.jsx`) uses props and array methods, Unicafe uses derived statistics and a guard clause, and Anecdotes uses immutable vote updates and a derived leader. `main.jsx` currently renders Anecdotes. Earlier form and validation practice is in `part1/bareTest/src/App.jsx`.
+All 14 Part 1 exercises are complete and browser-checked. In `part1/app/src`, Course Information (`Course.jsx`) uses props and array methods, Unicafe uses derived statistics and a guard clause, and Anecdotes uses immutable vote updates and a derived leader. `main.jsx` currently renders App.jsx. Earlier form and validation practice is in `part1/bareTest/src/App.jsx`.
 
 ## How to continue
 
-Resume Part 2 with the unanswered recall question “Why does React need a stable `key` when rendering a list?” Wait for the learner’s answer. They have used keys before. Continue with rendering collections and modules using Course Information as the starting example. No Part 2 exercise has started.
+Exercises 2.1–2.10 are complete. App.jsx renders Phonebook.jsx in `part1/app/src`. Filter, PrintPersons and PersonForm are extracted and browser-tested. Part 2c has started. The learner has written an HTTP server in C, explained why a refresh resets contacts and predicted the order for an already fulfilled promise and a timer.
+
+Resume with this unanswered question and wait for the learner’s reasoning. “Does JavaScript wait for all pending promises to settle before running a ready timer, or does it drain the queued microtasks?”
+
+Use the fetch example in `part2/README.md` if needed. Then introduce JSON Server, Axios and useEffect for loading contacts. No server setup yet.
 
 ## Recordkeeping
 

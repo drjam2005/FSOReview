@@ -121,3 +121,21 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Completed Anecdotes 1.13. Learner used a functional updater and map to increment only the selected index and verified independent counts after switching anecdotes. Next, derive the most-voted anecdote.
 - Completed Anecdotes 1.14 and all Part 1 exercises. Learner derived the leading index with Math.max and indexOf, corrected the displayed vote count and confirmed the leader stays accurate when switching anecdotes. Next, Part 2 collections and modules.
 - Paused for the night before answering the Part 2 recall question about React list keys. Resume there before starting any Part 2 code.
+- Started Part 2. Reviewed stable keys and mapped exercises to the count prop. Learner verified both parts and total 17 in the browser. Next, extract Course for 2.1.
+- Completed 2.1. App passes the course object to Course, which renders Header, Content and Total. Browser still shows 17. Next, test the existing total with another part.
+- Completed 2.2 and 2.3. Adding a third part with 14 exercises updated the browser total to 31 using the existing reduce calculation. Next, render multiple courses.
+- Completed 2.4. Learner used nested maps with stable IDs and confirmed two courses with three parts and a total of 6 each. Next, extract the Course module.
+- Completed 2.5. Learner moved Course and its children into Course.jsx, imported the default export in App.jsx and verified both totals remained 6. Next, Phonebook 2.6.
+- Completed 2.6. Learner explained the empty-array ID fallback and confirmed new names appear and the input clears. Next, check for duplicate names.
+- Completed 2.7. Reviewed the duplicate guard using some, a named alert and an early return before ID generation. Learner connected the alert value to React state snapshots. Next, add phone numbers.
+- Phonebook 2.8 stores trimmed names and numbers. Learner confirmed that surrounding spaces no longer bypass duplicate detection. Empty-field guards still need to check the trimmed values.
+- Completed 2.8. Both guards now check trimmed values. Learner confirmed a whitespace-only name is rejected. Next, filter contacts by name.
+- Completed 2.9. Learner verified that ARTO finds Arto Hellas and clearing the search restores all contacts in a single filtered list. Next, extract Filter and PersonForm.
+- Completed 2.10 and Part 2b. Learner extracted Filter and PersonForm, kept state in Phonebook and verified adding, duplicate rejection and filtering in the browser. Next, Part 2c on loading contacts from a server.
+
+## 2026-12-22 — Part 2c, asynchronous requests
+
+- Explained why refreshing the page resets contacts stored in React state. Prior experience includes writing an HTTP server in C.
+- Reviewed nonblocking requests, promises, nested microtasks and zero-delay timers. Correctly predicted A D C B when C was a fulfilled promise callback and B was a timer.
+- Compared a pending fetch with an already fulfilled promise. The ordering of the fetch callback and timer needs another recall check. Server setup has not started.
+- Paused before pushing. Resume with “Does JavaScript wait for all pending promises to settle before running a ready timer, or does it drain the queued microtasks?”
