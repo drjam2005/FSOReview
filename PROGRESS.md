@@ -74,6 +74,9 @@ Update this page as you review. Mark a topic complete when you can explain it an
   - [x] Explain why reloading resets contacts held in React state
   - [x] Predict the order of synchronous logs, a fulfilled promise callback and a zero-delay timer
   - [ ] Explain how a pending fetch changes the possible callback order
+  - [x] Start JSON Server with three contacts on port 3001
+  - [x] Verify that GET /persons returns an array and write an async Axios helper
+  - [ ] Explain why requests belong outside render and test the helper in useEffect
   - [ ] Load Phonebook contacts from a server
 - [ ] Altering data on the server
 - [ ] Adding styles to React applications

@@ -19,9 +19,9 @@ All 14 Part 1 exercises are complete and browser-checked. In `part1/app/src`, Co
 
 Exercises 2.1–2.10 are complete. App.jsx renders Phonebook.jsx in `part1/app/src`. Filter, PrintPersons and PersonForm are extracted and browser-tested. Part 2c has started. The learner has written an HTTP server in C, explained why a refresh resets contacts and predicted the order for an already fulfilled promise and a timer.
 
-Resume with this unanswered question and wait for the learner’s reasoning. “Does JavaScript wait for all pending promises to settle before running a ready timer, or does it drain the queued microtasks?”
+The learner verified that GET /persons returns an array. In `part1/app/src/Phonebook.jsx`, getPersons awaits axios.get and logs response.data. It is uncalled and contacts still use local state. Restart JSON Server from `part1/app` with `npx json-server db.json --port 3001` if needed.
 
-Use the fetch example in `part2/README.md` if needed. Then introduce JSON Server, Axios and useEffect for loading contacts. No server setup yet.
+Resume with “If you called getPersons() directly in the Phonebook component body, what would happen each time you typed in the search field?” Wait for the answer before introducing useEffect and loading contacts into state.
 
 ## Recordkeeping
 

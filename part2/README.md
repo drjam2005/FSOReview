@@ -6,7 +6,6 @@ Course: [Full Stack Open Part 2](https://fullstackopen.com/en/part2)
 
 Exercises 2.1–2.10 are complete. Part 2c is in progress. [Phonebook](../part1/app/src/Phonebook.jsx) still initializes contacts from local state on every page reload.
 
-**Open question** — Does JavaScript wait for all pending promises to settle before running a ready timer, or does it drain the queued microtasks?
 
 ## Event loop practice
 
@@ -21,6 +20,6 @@ Assume the request succeeds. A and D run synchronously. The timer and response c
 
 A microtask checkpoint runs queued callbacks until the queue is empty, including callbacks added by other microtasks. A pending request queues its fulfillment callback only once its promise fulfills.
 
-Next, set up JSON Server and use Axios and React’s `useEffect` to load contacts.
+From `part1/app`, run `npx json-server db.json --port 3001`. The [persons endpoint](http://localhost:3001/persons) returns an array. The Axios helper is ready to test. Resume with what happens if getPersons runs during render, then introduce useEffect.
 
 Track exercises in [PROGRESS.md](../PROGRESS.md) and milestones in [STUDY_LOG.md](../STUDY_LOG.md).

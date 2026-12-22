@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import axios from 'axios'
 
 function PrintPersons({ persons }) {
 	return (
@@ -10,6 +11,11 @@ function PrintPersons({ persons }) {
 		}
 		</ol>
 	)
+}
+
+async function getPersons() {
+	const response = await axios.get("http://localhost:3001/persons");
+	console.log(response.data);
 }
 
 function Filter({ search, setSearch }) {

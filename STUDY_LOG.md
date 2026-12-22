@@ -139,3 +139,5 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Reviewed nonblocking requests, promises, nested microtasks and zero-delay timers. Correctly predicted A D C B when C was a fulfilled promise callback and B was a timer.
 - Compared a pending fetch with an already fulfilled promise. The ordering of the fetch callback and timer needs another recall check. Server setup has not started.
 - Paused before pushing. Resume with “Does JavaScript wait for all pending promises to settle before running a ready timer, or does it drain the queued microtasks?”
+- Practiced fetch response headers versus body parsing, promise chaining and await. Installed JSON Server, verified three contacts in db.json and confirmed server startup on port 3001. Next, inspect GET /persons.
+- Verified GET /persons returns an array and discussed how top-level JSON resources map to routes. Installed Axios and corrected getPersons to await the response before reading response.data. The helper is uncalled and untested. Paused before useEffect at the question of what calling it during render would do when typing in search.
