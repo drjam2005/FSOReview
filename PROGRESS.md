@@ -70,16 +70,26 @@ Update this page as you review. Mark a topic complete when you can explain it an
 - [x] Exercise 2.8 — Add phone numbers to contacts
 - [x] Exercise 2.9 — Filter contacts by name regardless of case
 - [x] Exercise 2.10 — Extract Phonebook components
-- [ ] Getting data from a server
+- [x] Exercise 2.11 — Load contacts from the server on mount
   - [x] Explain why reloading resets contacts held in React state
   - [x] Predict the order of synchronous logs, a fulfilled promise callback and a zero-delay timer
   - [ ] Explain how a pending fetch changes the possible callback order
   - [x] Start JSON Server with three contacts on port 3001
   - [x] Verify that GET /persons returns an array and write an async Axios helper
-  - [ ] Explain why requests belong outside render and test the helper in useEffect
-  - [ ] Load Phonebook contacts from a server
-- [ ] Altering data on the server
+  - [x] Explain why requests belong outside render and test the helper in useEffect
+  - [x] Load Phonebook contacts from a server
+  - [x] Initialize persons with an empty array to remove the placeholder contact
+- [x] Altering data on the server
+  - [x] Exercise 2.12 — Save new contacts with POST
+  - [x] Exercise 2.13 — Extract HTTP requests into a service module
+  - [x] Exercise 2.14 — Confirm and delete contacts
+  - [x] Exercise 2.15 — Confirm and update an existing contact’s number
 - [ ] Adding styles to React applications
+  - [ ] Exercise 2.16 — Show styled success notifications
+    - [x] Set and render a message after POST and schedule a five-second reset
+    - [x] Handle overlapping timers and successful number changes
+    - [ ] Render the notification div conditionally with JSX className
+    - [ ] Style the message and verify it in the browser
 - [ ] Review the Part 2 exercises
 
 ## Part 3 — Programming a server with NodeJS and Express

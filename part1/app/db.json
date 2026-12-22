@@ -1,19 +1,15 @@
 {
   "persons": [
     {
-      "id": "1",
-      "name": "Arto Hellas",
-      "number": "040-123456"
+      "name": "jam",
+      "number": "12312313",
+      "id": "926ccFtpMYE"
     },
     {
-      "id": "2",
-      "name": "Ada Lovelace",
-      "number": "39-44-5323523"
-    },
-    {
-      "id": "3",
-      "name": "Alan Turing",
-      "number": "44-123456"
+      "name": "asd",
+      "number": "21132312312",
+      "id": "p4hdOSjis0c"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

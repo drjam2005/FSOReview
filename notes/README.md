@@ -8,4 +8,12 @@ The current learning snapshot is in [`../CODEX_README.md`](../CODEX_README.md); 
 
 - [Unicafe](../part1/app/src/Unicafe.jsx) stores the three counters and derives the statistics. Returning early when the total is zero avoids dividing by zero.
 - [Anecdotes](../part1/app/src/Anecdotes.jsx) uses `map` to create a new votes array. The selected index and the leading index can differ, so each display reads its own count.
-- [Course Information](../part1/app/src/App.jsx) is the starting example for the Part 2 list review.
+- [Course Information](../part1/app/src/Course.jsx) is the starting example for the Part 2 list review.
+
+## Part 2 patterns to reuse
+
+- The [Axios service](../part1/app/src/services/persons.js) returns the response body for GET, POST and PUT. Reading `data` again in React previously appended `undefined`. DELETE returns the status.
+- [Phonebook](../part1/app/src/Phonebook.jsx) waits for DELETE before fetching the list again. A successful PUT replaces the matching contact by ID using `map`.
+- A local duplicate check gives quick feedback. Concurrent writes still need server-side uniqueness enforcement.
+- The timer ID lives in `useRef` across renders. Cancelling the previous timeout gives the latest message a full five seconds.
+- JSX uses `className="notification"` for the CSS selector `.notification`. An empty styled element can still display a border and padding.

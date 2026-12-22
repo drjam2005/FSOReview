@@ -4,7 +4,7 @@ This repository's Part 0 is a practical setup primer for Node.js, npm, and React
 
 The goal is to understand what each setup command creates and how a React app gets from source files to a page in your browser. The official Full Stack Open Part 1 also starts its React work with Vite: [Introduction to React](https://fullstackopen.com/en/part1/introduction_to_react/).
 
-To run the completed exercises after cloning, follow the [Part 1 app instructions](../part1/app/README.md). The setup walkthrough below is for creating a fresh project.
+To run the completed exercises after cloning, follow the [Part 1 app instructions](../part1/app/README.md#running-the-phonebook). The Phonebook uses two development processes, Vite and JSON Server. The setup walkthrough below is for creating a fresh project.
 
 ## 1. Install and check Node.js
 

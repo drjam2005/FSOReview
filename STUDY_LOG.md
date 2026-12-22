@@ -141,3 +141,15 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Paused before pushing. Resume with “Does JavaScript wait for all pending promises to settle before running a ready timer, or does it drain the queued microtasks?”
 - Practiced fetch response headers versus body parsing, promise chaining and await. Installed JSON Server, verified three contacts in db.json and confirmed server startup on port 3001. Next, inspect GET /persons.
 - Verified GET /persons returns an array and discussed how top-level JSON resources map to routes. Installed Axios and corrected getPersons to await the response before reading response.data. The helper is uncalled and untested. Paused before useEffect at the question of what calling it during render would do when typing in search.
+- Phonebook 2.11 loads three contacts after refresh. Learner passed setPersons into getPersons from a mount effect. The initial state still includes a hardcoded Arto contact. Next, initialize with an empty array.
+- Completed 2.11. Learner removed the placeholder and explained that getPersons replaces the initial empty array with the server response. Next, persist new contacts with POST.
+- Completed 2.12. Learner appends the server-created contact, clears inputs only after a successful POST and verified persistence after refresh. Next, extract GET and POST into a service module.
+- Completed 2.13. Extracted GET and POST into services/persons.js and fixed double access to response.data. Learner verified that local duplicate checks ignore case and surrounding spaces and identified the server as responsible for enforcing uniqueness. Next, delete contacts by ID.
+- Completed 2.14. Learner passed the person into the delete button and awaited DELETE before refreshing the list. Cancel preserved the contact and confirmed deletion persisted after reload. Next, update existing phone numbers.
+- Completed 2.15 and Part 2d. Learner confirmed a PUT update persisted after refresh without creating a duplicate. Next, show temporary success notifications in 2.16.
+- Paused during 2.16 before pushing. Source review confirmed conditional rendering and a five-second timeout after a successful addition. Styling, update feedback and browser testing remain. Resume with the timer question. James is added at 0 seconds and Alice at 3 seconds. What happens to Alice’s notification when James’s timer fires at 5 seconds?
+
+## 2026-12-23
+
+- Exercise 2.16. Learner used useRef and clearTimeout in a shared notification helper for additions and updates. Browser test confirmed the second message lasts five full seconds. Next, style the notification.
+- Paused after introducing JSX `className`. Resume by replacing the bold element with a conditional notification div. CSS and visual verification remain open.

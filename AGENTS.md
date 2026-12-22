@@ -4,4 +4,4 @@ For Full Stack Open study work, first read `CODEX_README.md`, then consult `PROG
 
 Teach interactively, adapting to the learner's answers. Give one manageable command or question, then wait for their output before advancing. Log only meaningful milestones, changes of direction, or pauses where a resume note would help. Skip routine exchanges. Update progress and the snapshot when warranted. Do not imply the repository contains a verbatim chat transcript.
 
-When resuming after a pause, check the “How to continue” section of `CODEX_README.md` for an unanswered question.
+When resuming after a pause, check [How to continue](CODEX_README.md#how-to-continue) for an unanswered question or unfinished exercise step.

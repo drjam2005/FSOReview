@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import axios from 'axios'
 import Server from './services/persons.js'
 
@@ -71,16 +71,24 @@ function PersonForm({
 	)
 }
 
+
 function Phonebook() {
 	const [persons, setPersons] = useState([]);
 	const [newName, setNewName] = useState('');
 	const [newNumber, setNewNumber] = useState('');
 	const [search, setSearch] = useState('');
 	const [notif, setNotif] = useState('');
+	const timerID = useRef(null);
 
 	useEffect(() => {
 		getPersons(setPersons)
 	}, []);
+
+	function showNotification(message) {
+		setNotif(message);
+		clearTimeout(timerID.current);
+		timerID.current = setTimeout(() => setNotif(''), 5000);
+	}
 
 	async function getPersons(setPersons) {
 		const persons = await Server.getAll();
@@ -113,6 +121,8 @@ function Phonebook() {
 					setPersons(prev => prev.map(p => p.id !== updatedPerson.id ? p : updatedPerson));
 					setNewName('');
 					setNewNumber('');
+
+					showNotification(`Updated ${name}!`);
 				} catch (error) {
 					console.error(error);
 				}
@@ -125,9 +135,7 @@ function Phonebook() {
 			setPersons(prev => [...prev, person]);
 			setNewName('');
 			setNewNumber('');
-
-			setNotif(`Added ${name}!`);
-			setTimeout(() => setNotif(''), 5000);
+			showNotification(`Added ${name}!`);
 		} catch (error) {
 			console.error(error);
 		}

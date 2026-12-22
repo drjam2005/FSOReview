@@ -18,7 +18,7 @@ The extracted `Person` row receives data and callbacks from Manager. Browser che
 
 ## Completed exercises
 
-All 14 exercises are complete. See the [exercise app](app/README.md) for startup instructions and component links. Continue with [Part 2](../part2/README.md).
+All 14 exercises are complete. See the [exercise app](app/README.md) for startup instructions and component links. The same Vite app now runs the [Phonebook](app/src/Phonebook.jsx) for [Part 2](../part2/README.md#resume-here), where exercise 2.16 revisits conditional rendering.
 
 ## Other practice files
 
