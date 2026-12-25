@@ -17,3 +17,7 @@ The current learning snapshot is in [`../CODEX_README.md`](../CODEX_README.md); 
 - A local duplicate check gives quick feedback. Concurrent writes still need server-side uniqueness enforcement.
 - The timer ID lives in `useRef` across renders. Cancelling the previous timeout gives the latest message a full five seconds.
 - JSX uses `className="notification"` for the CSS selector `.notification`. An empty styled element can still display a border and padding.
+
+## Country search
+
+[Countries.jsx](../part1/app/src/Countries.jsx) stores the country array and search text. Filtering during render keeps results current when either changes. The [Axios service](../part1/app/src/services/countries.js) returns `response.data`, so the component receives the array when the promise fulfills.

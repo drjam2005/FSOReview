@@ -1,0 +1,23 @@
+.success {
+	font-weight: bold;
+	font-size: 20px;
+	color: green;
+	text-align: center;
+	background-color: #181818FF;
+	border: 2px solid green;
+	border-radius: 20px;
+	padding: 20px;
+	margin: 5px;
+}
+
+.error {
+	font-weight: bold;
+	font-size: 20px;
+	color: red;
+	text-align: center;
+	background-color: #181818FF;
+	border: 2px solid red;
+	border-radius: 20px;
+	padding: 20px;
+	margin: 5px;
+}

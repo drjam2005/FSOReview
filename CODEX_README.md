@@ -9,19 +9,19 @@ Read this file at the start of a study session, then check `PROGRESS.md`, `STUDY
 - Teach interactively: ask one manageable recall or coding question at a time, respond to the learner's attempt, give targeted hints/explanations, then choose the next step based on what they demonstrate.
 - Be encouraging and matter-of-fact about forgotten material. Rebuild from fundamentals without implying they should already remember it.
 
-## Progress snapshot — 2026-12-23
+## Progress snapshot — 2026-12-25
 
 ## Part 2 in progress
 
-All 14 Part 1 exercises are complete and browser-checked. In `part1/app/src`, Course Information (`Course.jsx`) uses props and array methods, Unicafe uses derived statistics and a guard clause, and Anecdotes uses immutable vote updates and a derived leader. `main.jsx` currently renders App.jsx. Earlier form and validation practice is in `part1/bareTest/src/App.jsx`.
+All 14 Part 1 exercises are complete and browser-checked. In `part1/app/src`, Course Information (`Course.jsx`) uses props and array methods, Unicafe uses derived statistics and a guard clause, and Anecdotes uses immutable vote updates and a derived leader. `main.jsx` currently imports Countries.jsx as `App`. Earlier form and validation practice is in `part1/bareTest/src/App.jsx`.
 
 ## How to continue
 
-Exercises 2.1–2.15 are complete. The Phonebook in `part1/app/src/Phonebook.jsx` uses the Axios service in `services/persons.js` for all four CRUD operations. See `part1/app/README.md` for startup commands.
+Exercises 2.1–2.17 are complete. The Phonebook in `part1/app/src/Phonebook.jsx` uses the Axios service in `services/persons.js` for all four CRUD operations. See `part1/app/README.md` for startup commands.
 
-Exercise 2.16 is in progress. The learner used `useRef` and `clearTimeout` in `showNotification` and verified that the latest message lasts five seconds. JSX still renders `<b> {notif} </b>`.
+Exercise 2.18 is underway in `part1/app/src/Countries.jsx`. The learner fetches countries on mount, derives search results during render and verified the search branches. The single-country view displays only the common name.
 
-Resume with one task. Replace the bold element with a `div` using `className="notification"` and render it only when `notif` is nonempty using `&&`. Wait for the attempt before introducing CSS and browser checks.
+Resume with this question and wait for the learner’s answer. What data types are `capital`, `area`, `languages` and `flags` in the [Philippines response](https://studies.cs.helsinki.fi/restcountries/api/name/philippines)?
 
 ## Recordkeeping
 

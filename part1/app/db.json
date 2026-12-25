@@ -1,15 +1,4 @@
 {
-  "persons": [
-    {
-      "name": "jam",
-      "number": "12312313",
-      "id": "926ccFtpMYE"
-    },
-    {
-      "name": "asd",
-      "number": "21132312312",
-      "id": "p4hdOSjis0c"
-    }
-  ],
+  "persons": [],
   "$schema": "./node_modules/json-server/schema.json"
 }

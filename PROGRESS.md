@@ -85,11 +85,16 @@ Update this page as you review. Mark a topic complete when you can explain it an
   - [x] Exercise 2.14 — Confirm and delete contacts
   - [x] Exercise 2.15 — Confirm and update an existing contact’s number
 - [ ] Adding styles to React applications
-  - [ ] Exercise 2.16 — Show styled success notifications
+  - [x] Exercise 2.16 — Show styled success notifications
     - [x] Set and render a message after POST and schedule a five-second reset
     - [x] Handle overlapping timers and successful number changes
-    - [ ] Render the notification div conditionally with JSX className
-    - [ ] Style the message and verify it in the browser
+    - [x] Render the notification div conditionally with JSX className
+    - [x] Style the message and verify it in the browser
+  - [x] Exercise 2.17 — Show an error when updating an already deleted contact
+  - [ ] Exercise 2.18 — Search countries and display details
+    - [x] Fetch countries with Axios and derive matches from the search string
+    - [x] Verify broad, list, single and empty search results in the browser
+    - [ ] Inspect the API fields and display capital, area, languages and flag
 - [ ] Review the Part 2 exercises
 
 ## Part 3 — Programming a server with NodeJS and Express

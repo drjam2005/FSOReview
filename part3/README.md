@@ -2,7 +2,7 @@
 
 Course: [Full Stack Open Part 3](https://fullstackopen.com/en/part3)
 
-Part 3 has not started. Continue with [Part 2](../part2/README.md#resume-here) first. See [the progress tracker](../PROGRESS.md) for the remaining topics.
+Part 3 has not started. Continue with [Part 2 country details](../part2/README.md#resume-here) first. See [the progress tracker](../PROGRESS.md) for the remaining topics.
 
 ## Notes
 

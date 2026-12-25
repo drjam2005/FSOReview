@@ -26,7 +26,7 @@ Use the official course pages as the source of truth for instructions. Keep your
 
 Each part folder has a README to record what you reviewed and exercises you want to redo. Add projects or exercises beneath that folder as you go.
 
-All 14 [Part 1 exercises](part1/app/README.md) are complete. Exercises 2.1–2.15 are complete. Resume [Part 2e](part2/README.md) at exercise 2.16. The timer works. Next, render the Phonebook notification conditionally and style it.
+All 14 Part 1 exercises and exercises 2.1–2.17 are complete. [Run Countries](part1/app/README.md#running-countries) to resume [exercise 2.18](part2/README.md#resume-here). Search works and country details are next.
 
 ## Review approach
 

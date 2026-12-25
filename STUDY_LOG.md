@@ -153,3 +153,9 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 
 - Exercise 2.16. Learner used useRef and clearTimeout in a shared notification helper for additions and updates. Browser test confirmed the second message lasts five full seconds. Next, style the notification.
 - Paused after introducing JSX `className`. Resume by replacing the bold element with a conditional notification div. CSS and visual verification remain open.
+
+## 2026-12-25
+
+- Completed 2.16. Learner imported Phonebook.css, conditionally rendered the notification div and verified the styled message disappeared after five seconds. Next, handle a missing contact during an update.
+- Completed 2.17. Two-tab testing confirmed a red 404 notification and removal of the stale contact after correcting p.name.id to p.id. Next, country search.
+- Paused during 2.18. Learner explained why derived results update on every render. Browser checks showed that `land` was too broad, `United` produced a list, `Philippines` showed a name and `asdfgh` returned no matches. Next, inspect the Philippines response before expanding RenderSingularCountry.

@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import axios from 'axios'
 import Server from './services/persons.js'
+import './Phonebook.css'
 
 function Button({ person, setPersons }) {
 	return (
@@ -77,17 +78,20 @@ function Phonebook() {
 	const [newName, setNewName] = useState('');
 	const [newNumber, setNewNumber] = useState('');
 	const [search, setSearch] = useState('');
-	const [notif, setNotif] = useState('');
+	const [notif, setNotif] = useState({
+		type: 'success',
+		message: ''
+	});
 	const timerID = useRef(null);
 
 	useEffect(() => {
 		getPersons(setPersons)
 	}, []);
 
-	function showNotification(message) {
-		setNotif(message);
+	function showNotification(message, type = 'success') {
+		setNotif({ type, message });
 		clearTimeout(timerID.current);
-		timerID.current = setTimeout(() => setNotif(''), 5000);
+		timerID.current = setTimeout(() => setNotif({ type: `success`, message: ``}), 5000);
 	}
 
 	async function getPersons(setPersons) {
@@ -124,7 +128,15 @@ function Phonebook() {
 
 					showNotification(`Updated ${name}!`);
 				} catch (error) {
-					console.error(error);
+					if(error.response?.status === 404) {
+						console.error(`${error}: not found!`);
+						setPersons(prev => prev.filter(p => 
+							p.id !== existingPerson.id
+						));
+						showNotification(`Information of ${existingPerson.name} is gone from the server!`, `error`);
+					} else {
+						console.error(`${error}: undefined error!`);
+					}
 				}
 			}
 			return;
@@ -158,7 +170,8 @@ function Phonebook() {
 				setNewNumber={setNewNumber}
 			/>
 
-			<b> {notif} </b>
+
+			{ notif.message && <div className={notif.type}> {notif.message} </div> }
 		</>
 	)
 }
