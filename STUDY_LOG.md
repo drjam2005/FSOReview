@@ -159,3 +159,15 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Completed 2.16. Learner imported Phonebook.css, conditionally rendered the notification div and verified the styled message disappeared after five seconds. Next, handle a missing contact during an update.
 - Completed 2.17. Two-tab testing confirmed a red 404 notification and removal of the stale contact after correcting p.name.id to p.id. Next, country search.
 - Paused during 2.18. Learner explained why derived results update on every render. Browser checks showed that `land` was too broad, `United` produced a list, `Philippines` showed a name and `asdfgh` returned no matches. Next, inspect the Philippines response before expanding RenderSingularCountry.
+
+## 2026-12-30
+
+- Completed 2.18. Used Object.values for languages and stable keys for both lists. Learner verified the Philippines name, flag, languages, capital and area without console warnings. Next, add Show buttons to multiple matches.
+
+## 2026-12-31
+
+- Completed 2.19. Field calls the search setter with the full country name. Learner confirmed Show updates the input and displays details. Next, add capital weather.
+- Exercise 2.20. Learner fetched Open-Meteo data using capital coordinates and verified temperature and wind updates for Manila and Tokyo. Next, map weather_code to an icon.
+- Expanded the Countries weather map to 29 Open-Meteo codes. Lookup tests, fallback and production build passed. Browser icon check remains.
+- Completed 2.20 and all 20 Part 2 exercises. Learner confirmed the icon appears beside the temperature across countries. Next, Part 3 Node.js and Express.
+- Started Part 3a. Learner confirmed experience implementing a C socket server. Paused after reading the Node HTTP example, before explaining how Node selects the request handler. No backend project started.

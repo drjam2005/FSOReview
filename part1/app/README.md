@@ -10,7 +10,7 @@ All three exercise series were checked in the browser.
 
 ## Running Countries
 
-From `part1/app`, run `npm ci` after cloning, then `npm run dev`. Open the URL printed by Vite. [main.jsx](src/main.jsx) imports [Countries.jsx](src/Countries.jsx) as `App`. The [countries service](src/services/countries.js) connects directly to the Helsinki API. Try `United` for a list and `Philippines` for one country.
+From `part1/app`, run `npm ci` after cloning, then `npm run dev`. Open the URL printed by Vite. [main.jsx](src/main.jsx) imports [Countries.jsx](src/Countries.jsx) as `App`. The [countries service](src/services/countries.js) connects directly to the Helsinki API. Try `United` for a list and select **Show**. The [weather service](src/services/weather.js) uses capital coordinates to fetch temperature, wind speed and a weather code from Open-Meteo.
 
 ## Running the Phonebook
 

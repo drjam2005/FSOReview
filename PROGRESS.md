@@ -84,22 +84,28 @@ Update this page as you review. Mark a topic complete when you can explain it an
   - [x] Exercise 2.13 — Extract HTTP requests into a service module
   - [x] Exercise 2.14 — Confirm and delete contacts
   - [x] Exercise 2.15 — Confirm and update an existing contact’s number
-- [ ] Adding styles to React applications
+- [x] Adding styles to React applications
   - [x] Exercise 2.16 — Show styled success notifications
     - [x] Set and render a message after POST and schedule a five-second reset
     - [x] Handle overlapping timers and successful number changes
     - [x] Render the notification div conditionally with JSX className
     - [x] Style the message and verify it in the browser
   - [x] Exercise 2.17 — Show an error when updating an already deleted contact
-  - [ ] Exercise 2.18 — Search countries and display details
+  - [x] Exercise 2.18 — Search countries and display details
     - [x] Fetch countries with Axios and derive matches from the search string
     - [x] Verify broad, list, single and empty search results in the browser
-    - [ ] Inspect the API fields and display capital, area, languages and flag
-- [ ] Review the Part 2 exercises
+    - [x] Inspect the API fields and display capital, area, languages and flag
+  - [x] Exercise 2.19 — Add a Show button to each country result
+  - [x] Exercise 2.20 — Display weather for the selected capital
+    - [x] Verify temperature and wind speed for Manila and Tokyo
+    - [x] Map all 29 documented weather codes and test the fallback
+    - [x] Verify the weather icon in the browser
+- [x] Review the Part 2 exercises
 
 ## Part 3 — Programming a server with NodeJS and Express
 
 - [ ] Node.js and Express basics
+  - [ ] Explain how Node handles incoming requests in the [Part 3a example](part3/README.md#resume-here)
 - [ ] Deploying an app to the internet
 - [ ] Saving data to MongoDB
 - [ ] Validation and ESLint

@@ -21,3 +21,7 @@ The current learning snapshot is in [`../CODEX_README.md`](../CODEX_README.md); 
 ## Country search
 
 [Countries.jsx](../part1/app/src/Countries.jsx) stores the country array and search text. Filtering during render keeps results current when either changes. The [Axios service](../part1/app/src/services/countries.js) returns `response.data`, so the component receives the array when the promise fulfills.
+
+## From the browser to the server
+
+The [Phonebook service](../part1/app/src/services/persons.js) sends HTTP requests from the browser. [Part 3a](../part3/README.md#resume-here) follows a request on the server side. Compare the Node example with the C sequence `socket()`, `bind()`, `listen()` and `accept()`.

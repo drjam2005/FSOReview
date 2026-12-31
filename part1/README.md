@@ -18,7 +18,7 @@ The extracted `Person` row receives data and callbacks from Manager. Browser che
 
 ## Completed exercises
 
-All 14 exercises are complete. The shared [Vite app](app/README.md#running-countries) currently runs [Countries](app/src/Countries.jsx) for [exercise 2.18](../part2/README.md#resume-here).
+All 14 exercises are complete. The shared [Vite app](app/README.md#running-countries) currently runs [Countries](app/src/Countries.jsx) from [exercises 2.18–2.20](../part2/README.md#resume-here), including the capital weather display.
 
 ## Other practice files
 

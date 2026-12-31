@@ -4,11 +4,9 @@ Course: [Full Stack Open Part 2](https://fullstackopen.com/en/part2)
 
 ## Resume here
 
-Exercises 2.1–2.17 are complete. [Phonebook](../part1/app/src/Phonebook.jsx) loads contacts on mount and persists additions, updates and deletions through [the service module](../part1/app/src/services/persons.js).
+Exercises 2.1–2.20 are complete. [Phonebook](../part1/app/src/Phonebook.jsx) loads contacts on mount and persists additions, updates and deletions through [the service module](../part1/app/src/services/persons.js).
 
-Exercise 2.18 is in progress. [Run Countries](../part1/app/README.md#running-countries) and try `United` for multiple matches. [RenderSingularCountry](../part1/app/src/Countries.jsx) currently shows the country name.
-
-What data types are `capital`, `area`, `languages` and `flags` in the [Philippines response](https://studies.cs.helsinki.fi/restcountries/api/name/philippines)?
+[Countries](../part1/app/src/Countries.jsx) displays capital weather and icons. Browser checks passed for Manila and Tokyo. The [weather service](../part1/app/src/services/weather.js) uses Open-Meteo. All 29 mapped weather codes and the fallback passed lookup checks. Continue with [Part 3a](../part3/README.md#resume-here).
 
 ## Event loop practice
 
