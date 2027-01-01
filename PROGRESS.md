@@ -106,6 +106,13 @@ Update this page as you review. Mark a topic complete when you can explain it an
 
 - [ ] Node.js and Express basics
   - [ ] Explain how Node handles incoming requests in the [Part 3a example](part3/README.md#resume-here)
+  - [x] Route GET requests and return 404 for unknown paths
+  - [x] Read a raw POST body from the request stream
+  - [x] Install Express and create a basic GET route
+  - [x] Add parameterized routes and JSON body parsing
+  - [x] Build a small in-memory Phonebook API with GET and POST
+  - [x] Return 400 for incomplete POST data
+  - [ ] Enforce duplicate names with a 409 response
 - [ ] Deploying an app to the internet
 - [ ] Saving data to MongoDB
 - [ ] Validation and ESLint

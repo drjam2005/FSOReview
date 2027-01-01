@@ -28,3 +28,9 @@ The Phonebook mock server also uses port 3001. If it is running, stop it or choo
 How can the backend enforce unique contact names if two clients submit the same name concurrently? Revisit the [Phonebook service](../part1/app/src/services/persons.js) when implementing the API.
 
 ## Exercise work
+
+The raw server handles GET routes and collects POST bodies from the request stream. Express now provides the comparison implementation in `express-server.js`.
+
+`express-server.js` now serves `/about` on port 3002. Express returns a default 404 response for unknown paths. Next, add a route parameter such as `/hello/:name`.
+
+The current API includes `GET /api/persons`, `GET /api/persons/:id`, and `POST /api/persons`. `express.json()` parses JSON into `request.body`, and incomplete POST data returns `400`. The next step is duplicate-name validation with `409 Conflict`.

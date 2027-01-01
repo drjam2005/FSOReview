@@ -171,3 +171,6 @@ User clarified they want Codex to walk them through Part 0 interactively, one sm
 - Expanded the Countries weather map to 29 Open-Meteo codes. Lookup tests, fallback and production build passed. Browser icon check remains.
 - Completed 2.20 and all 20 Part 2 exercises. Learner confirmed the icon appears beside the temperature across countries. Next, Part 3 Node.js and Express.
 - Started Part 3a. Learner confirmed experience implementing a C socket server. Paused after reading the Node HTTP example, before explaining how Node selects the request handler. No backend project started.
+- Built and tested a raw Node HTTP server on port 3002. Learner routed GET paths, returned 404 for unknown paths, inspected the raw HTTP POST format, and read a POST body from request stream chunks with `data` and `end` events. Next, introduce Express.
+- Installed Express in `part3`, created `express-server.js`, and verified `/about` returns 200 while `/unknown` returns Express’s default 404 response. Next, practice route parameters.
+- Built an Express Phonebook API with `/api/persons` collection and ID routes, `express.json()`, POST creation, generated IDs, and `400` validation for missing name or number. A GUI HTTP client confirmed `201 Created` and the `400` JSON error. Next, add duplicate-name protection with `409 Conflict`.

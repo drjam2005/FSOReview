@@ -25,3 +25,5 @@ The current learning snapshot is in [`../CODEX_README.md`](../CODEX_README.md); 
 ## From the browser to the server
 
 The [Phonebook service](../part1/app/src/services/persons.js) sends HTTP requests from the browser. [Part 3a](../part3/README.md#resume-here) follows a request on the server side. Compare the Node example with the C sequence `socket()`, `bind()`, `listen()` and `accept()`.
+
+The Express practice server uses `express.json()` to parse JSON request bodies, returns `201` for successful creation, `404` for missing resources, and `400` for incomplete input. Duplicate handling is still pending.

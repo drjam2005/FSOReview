@@ -19,9 +19,11 @@ All 14 Part 1 exercises are complete and browser-checked. In `part1/app/src`, Co
 
 Exercises 2.1–2.20 are complete. The Phonebook in `part1/app/src/Phonebook.jsx` uses the Axios service in `services/persons.js` for all four CRUD operations. See `part1/app/README.md` for startup commands.
 
-The learner verified temperature, wind and icons for multiple countries. Part 3a began with a comparison of the learner’s C socket server and the [Node HTTP example](part3/README.md#resume-here). No backend code has been written yet.
+The learner verified temperature, wind and icons for multiple countries. Part 3a began with a comparison of the learner’s C socket server and the [Node HTTP example](part3/README.md#resume-here). In `part3/server.js`, they routed GET paths, returned 404 for unknown routes, and read a raw POST body with `request.on('data')` and `request.on('end')`.
 
-Resume with this unanswered question and wait for the learner’s reasoning. How does Node know which function to run when an HTTP request arrives, without you writing an explicit `accept()` loop?
+The learner explained chunked request streams, installed Express in `part3`, added `/hello/:name`, enabled `express.json()`, and built `/api/persons` GET and POST routes backed by an in-memory array. The API returns `404` for missing IDs and `400` for missing name or number fields. A browser API client confirmed a successful `201` response and the validation error.
+
+Next, add server-side duplicate-name validation with a `409 Conflict` response, then continue the Express Phonebook API.
 
 ## Recordkeeping
 

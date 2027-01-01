@@ -8,6 +8,8 @@ Exercises 2.1–2.20 are complete. [Phonebook](../part1/app/src/Phonebook.jsx) l
 
 [Countries](../part1/app/src/Countries.jsx) displays capital weather and icons. Browser checks passed for Manila and Tokyo. The [weather service](../part1/app/src/services/weather.js) uses Open-Meteo. All 29 mapped weather codes and the fallback passed lookup checks. Continue with [Part 3a](../part3/README.md#resume-here).
 
+Part 3 has started with a raw Node server and `part3/express-server.js`. The Express server currently exposes a small in-memory Phonebook API. Its next task is duplicate-name validation.
+
 ## Event loop practice
 
 ```js

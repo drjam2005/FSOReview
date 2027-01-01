@@ -26,7 +26,7 @@ Use the official course pages as the source of truth for instructions. Keep your
 
 Each part folder has a README to record what you reviewed and exercises you want to redo. Add projects or exercises beneath that folder as you go.
 
-All 34 exercises in Parts 1 and 2 are complete. Resume [Part 3a](part3/README.md#resume-here) with the open question about Node HTTP request handling and the C socket loop.
+All 34 exercises in Parts 1 and 2 are complete. Resume [Part 3a](part3/README.md#resume-here) with the Express Phonebook API. The raw Node server, Express routes, JSON parsing, and basic POST validation are complete.
 
 ## Review approach
 
