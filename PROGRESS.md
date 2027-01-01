@@ -112,7 +112,9 @@ Update this page as you review. Mark a topic complete when you can explain it an
   - [x] Add parameterized routes and JSON body parsing
   - [x] Build a small in-memory Phonebook API with GET and POST
   - [x] Return 400 for incomplete POST data
-  - [ ] Enforce duplicate names with a 409 response
+  - [x] Enforce duplicate names with a 409 response
+  - [x] Add PUT and DELETE routes for updating and removing persons
+  - [x] Explain middleware, `express.json()`, and `next()` with a custom request logger
 - [ ] Deploying an app to the internet
 - [ ] Saving data to MongoDB
 - [ ] Validation and ESLint

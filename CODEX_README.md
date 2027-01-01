@@ -21,9 +21,11 @@ Exercises 2.1–2.20 are complete. The Phonebook in `part1/app/src/Phonebook.jsx
 
 The learner verified temperature, wind and icons for multiple countries. Part 3a began with a comparison of the learner’s C socket server and the [Node HTTP example](part3/README.md#resume-here). In `part3/server.js`, they routed GET paths, returned 404 for unknown routes, and read a raw POST body with `request.on('data')` and `request.on('end')`.
 
-The learner explained chunked request streams, installed Express in `part3`, added `/hello/:name`, enabled `express.json()`, and built `/api/persons` GET and POST routes backed by an in-memory array. The API returns `404` for missing IDs and `400` for missing name or number fields. A browser API client confirmed a successful `201` response and the validation error.
+The learner explained chunked request streams, installed Express in `part3`, added `/hello/:name`, enabled `express.json()`, and built the complete in-memory `/api/persons` CRUD API. POST validates fields and duplicate names with `400` and `409` responses. GET, PUT, and DELETE handle missing IDs with `404`, update records immutably, and return successful responses. The learner tested the routes with an API client.
 
-Next, add server-side duplicate-name validation with a `409 Conflict` response, then continue the Express Phonebook API.
+The learner then added custom request-logging middleware and explained that `next()` passes control to the next matching middleware or route. A request to `/api/persons` logged `GET /api/persons` and returned `200` JSON successfully.
+
+Next, install and configure the `morgan` package for standard request logging.
 
 ## Recordkeeping
 

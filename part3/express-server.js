@@ -8,6 +8,11 @@ let persons = [
 
 app.use(express.json());
 
+app.use((request, response, next) => {
+	console.log(request.method, request.path);
+	next();
+});
+
 app.get('/about', (request, response) => {
 	response.send('About this server');
 });
@@ -45,14 +50,65 @@ app.post('/api/persons', (request, response) => {
 		return;
 	}
 
+
+	const normalizedName = name.trim().toLowerCase();
+	const existingPerson = persons.find(p => 
+		p.name.trim().toLowerCase() === normalizedName
+	);
+
+	if(existingPerson) {
+		response.status(409).send(`Person with name: ${name} already exists!`);
+		return;
+	}
+
 	const person = {
 		id: Math.max(...persons.map(p => p.id), 0) + 1,
-		name, number,
+		name: name.trim(), number: number.trim(),
 	};
-
 	persons = [...persons, person];
 
 	response.status(201).json(person);
+});
+
+app.delete('/api/persons/:id', (request, response) => {
+	const idToDelete = Number(request.params.id);
+
+	// does person exist?
+	const person = persons.find(p => p.id === idToDelete);
+	if(!person) {
+		// idk what to return, maybe 404?
+		response.status(404).send({ error: `Person with id ${idToDelete} not found!` });
+		return;
+	}
+
+	persons = persons.filter(p => p.id !== idToDelete);
+	response.status(200).end();
+});
+
+app.put('/api/persons/:id', (request, response) => {
+	const idToUpdate = Number(request.params.id);
+
+	const {name, number} = request.body;
+
+	if(!name || !number) {
+		response.status(400).send({ error: 'must have name and number!' });
+		return;
+	}
+
+	const person = persons.find(p => p.id === idToUpdate);
+	if(!person) {
+		// idk what to return, maybe 404?
+		response.status(404).send({ error: `Person with id ${idToUpdate} not found!` });
+		return;
+	}
+
+	persons = persons.map(p => 
+		p.id === idToUpdate ? 
+		{...p, name: name.trim(), number: number.trim() }
+		: p
+	);
+
+	response.json(persons.find(p => p.id === idToUpdate));
 });
 
 app.use((request, response) => {
