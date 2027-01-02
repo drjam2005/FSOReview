@@ -25,7 +25,22 @@ The learner explained chunked request streams, installed Express in `part3`, add
 
 The learner then added custom request-logging middleware and explained that `next()` passes control to the next matching middleware or route. A request to `/api/persons` logged `GET /api/persons` and returned `200` JSON successfully.
 
-Next, install and configure the `morgan` package for standard request logging.
+The learner installed Morgan and compared its `tiny` and `dev` formats, verifying logs for both `200` and `404` responses. They built the React app, configured Express with `express.static()` to serve `part1/app/dist`, switched `main.jsx` to render `Phonebook.jsx`, and changed the Axios service to use the same-origin `/api/persons` endpoint. The browser rendered the Phonebook successfully through Express.
+
+The learner verified creating a person through the served Phonebook UI. The new record appeared, the browser request returned `201`, and refreshing preserved the record while the server stayed running.
+
+The learner also verified updating and deleting people through the UI. Morgan showed the corresponding PUT and DELETE requests, and the refreshed list reflected the changes.
+
+The learner refactored the Phonebook CRUD routes into `part3/routers/persons.js`, mounted with `app.use('/api/persons', personsRouter)`. They moved collection, ID, POST, PUT, and DELETE behavior into the router and tested the routed PUT and DELETE endpoints with `curl`.
+
+The learner started a fresh `part3-2` project and connected a Vite React frontend to an Express backend. Development initially required CORS because Vite ran on port 5173 and Express on 3002. They then built the frontend and configured Express static middleware to serve `frontend/dist`, allowing both the React page and `/persons` API to run on port 3002. The production build renders successfully.
+
+In `part3-2/backend`, the learner refactored the Phonebook routes into `routers/persons.js` and moved request logic into `controllers/persons.js`. The controller handles all CRUD operations, validation, status codes, and the `/info` response. The router now maps paths to named controller functions, and the complete API was tested successfully.
+
+The learner then extracted the in-memory data into `models/persons.js`, exporting functions for reading, finding, creating, and deleting records. Controllers now use the model as the single source of truth. The update operation currently composes the model's delete and create functions.
+
+Next, replace the in-memory model with MongoDB persistence.
+
 
 ## Recordkeeping
 

@@ -115,6 +115,15 @@ Update this page as you review. Mark a topic complete when you can explain it an
   - [x] Enforce duplicate names with a 409 response
   - [x] Add PUT and DELETE routes for updating and removing persons
   - [x] Explain middleware, `express.json()`, and `next()` with a custom request logger
+  - [x] Install and use Morgan request logging with `tiny` and `dev` formats
+  - [x] Build the React frontend and serve it from Express
+  - [x] Connect the frontend service to the Express `/api/persons` API
+  - [x] Verify creating a person through the production frontend and Express API
+  - [x] Verify updating and deleting people through the production frontend and Express API
+  - [x] Refactor Phonebook CRUD routes into an Express Router
+  - [x] Build a fresh React frontend and serve it from the Express backend on the same origin
+  - [x] Separate Express route mappings from Phonebook controller logic
+  - [x] Extract in-memory Phonebook data operations into a model module
 - [ ] Deploying an app to the internet
 - [ ] Saving data to MongoDB
 - [ ] Validation and ESLint
